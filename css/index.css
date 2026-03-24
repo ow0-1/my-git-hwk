@@ -1,0 +1,471 @@
+/* 首页样式 */
+
+
+/* 准备阶段 */
+
+/* 一、依照素材关系创建文件 */
+
+/* 二、编写版心居中标签，方便以后对各种元素的版心居中设置 */
+.wrapper{
+    margin: 0 auto;
+    width: 1200px;
+}
+
+/* 布局思路：先整体再局部， 从外到内，从上到下，从左到右 */
+
+/* 画盒子： 1）设施宽高背景色；2）调整盒子位置，用到flex布局、内外边距；3）控制图文格式 */
+
+/* 正式阶段 */
+
+/* header区域 */
+
+/* 先搞页面底色 */
+body{
+    background-color: #f3f5f7;
+}
+/* 头部区域 */
+.header{
+    background-color: #fff;
+    height: 100px;
+}
+
+.header .wrapper{
+    padding: 29px 0px;
+    display: flex;
+}
+
+/* logo */
+
+.logo a{
+    width: 195px;
+    height: 41px;
+    background-image: url(../images/logo.png);
+    display: block;
+    font-size: 0px;
+}
+
+/* 导航 */
+
+.nav ul{
+    display: flex;
+}
+
+.nav{
+    margin-left:102px;
+}
+
+.nav li{
+    padding-right: 24px;
+}
+
+.nav li a{
+    padding: 6px 8px;
+    display: block;
+    font-size: 19px;
+    line-height: 27px;
+}
+
+.nav li .active,
+.nav li a:hover{
+    border-bottom: 2px solid #00a4ff;
+}
+
+/* 搜索 */
+.search{
+    height: 40px;
+    width: 412px;
+    background: #f3f5f7;
+    border-radius: 20px;
+    margin-left: 64px;
+    padding-left: 19px;
+    padding-right: 12px;
+    display:flex
+}
+
+.search input{
+    border:0px;
+    background-color:transparent;
+    flex: 1;
+
+    /* 去掉焦点框 */
+    outline:none;
+}
+.search input::placeholder{
+    font-size: 14px;
+    color: #999;
+} 
+
+.search a{
+    height: 16px;
+    width: 16px;
+    background-image: url(../images/search.png);
+    align-self: center;
+}
+/* 用户 */
+.user{
+    margin-left: 32px;
+    margin-top: 4px;
+}
+
+.user img{
+    vertical-align: middle;
+    margin-right: 7px;
+}
+.user span{
+    font-size: 16px;
+    color:#666;
+}
+
+/* banner区域 */
+.banner{
+    height: 420px;
+    background-color: #0092cb;
+}
+
+.banner .wrapper{
+    display: flex;
+    justify-content: space-between;
+    height:420px;
+    background-image: url(../uploads/banner.png);
+}
+
+/* 左侧导航 */
+.banner .left{
+    width: 191px;
+    height: 420px;
+    background-color: rgba(0,0,0,0.42);
+    padding:3px 20px;
+}
+.banner .left a{
+    display: block;
+    height: 46px;
+    line-height: 46px;
+    font-size: 16px;
+    color: #fff;
+    background:url(../images/right.png) no-repeat right center;
+}
+.banner .left a:hover{
+    color:#00a4ff;
+    background-image: url(../images/right-hover.png);
+}
+
+/* 右侧我的课表 */
+.banner .right{
+   width: 218px;
+   height: 305px; 
+   background-color: #209dd5;
+   margin-top: 60px;
+   border-radius: 10px;
+}
+.banner .right h3{
+    font-size: 15px;
+    color: #fff;
+    line-height: 20px;
+    margin: 18px 129px 9px 14px;
+    font-weight: normal;
+}
+
+.banner .right .content{
+    padding: 14px;
+    background-color: #fff;
+    width: 218px;
+    height: 257px;
+    border-radius: 10px;
+}
+
+.banner .right dl{
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 12px;
+}
+
+.banner .right dt{
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.banner .right dd{
+    font-weight: normal;
+    font-size: 12px;
+    line-height: 17px;
+    margin:8px 0;
+}
+    
+
+.banner .right dd span{
+    color:#00a4ff;
+}
+
+.banner .right dd strong{
+    font-weight: normal;
+    color:#7d7d7d;
+}
+
+.banner .right a{
+    display:block;
+    width: 190px;
+    height: 32px;
+    background-color: #00a4ff;
+    text-align: center;
+    line-height: 32px;
+    border-radius: 15px;
+    color:#fff;
+    font-size: 14px;
+}
+
+/* recommend区域 */
+
+.recommend .wrapper{
+    display:flex;
+    margin-top: 12px;
+    width: 1200px;
+    height: 60px;
+    background-color: #fff;
+    box-shadow: 0px 1px 2px 0px rgba(211, 211, 211, 0.5);
+    padding:18px 20px;
+}
+
+.recommend ul{
+    display:flex;
+    flex:1; 
+}
+
+.recommend h3{
+    line-height: 24px;
+    color:#00a4ff;
+    font-size: 18px;
+    margin-right:20px;
+    font-weight: 400;
+}
+
+.recommend ul li a{
+    padding:0 24px;
+    border-right: 1px solid #e0e0e0;
+    font-size: 18px;
+    color:#333;
+
+}
+
+.recommend ul li:last-child a{
+    border: 0;
+}
+
+.recommend .mod{
+    font-size: 16px;
+    color:#00a4ff;
+}
+
+/* 精品课程区域 */
+.course{
+    height: 600px;
+    font-size: 21px;
+    line-height: 32px;
+}
+
+/* 头部区域 */
+.hd{
+    margin-top:32px;
+    margin-bottom: 15px;
+    display:flex;
+    justify-content: space-between;
+}
+
+.hd h3{
+    font-size: 21px;
+    line-height: 32px;
+}
+
+.hd .more{
+    background: url(../images/more.png) no-repeat right center;
+    font-size: 14px;
+    color:#999;
+    padding-right:20px;
+}
+
+/* 推荐栏目 */
+.bd ul{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.bd li{
+    width: 228px;
+    height: 271px;
+    background-color: pink;
+    margin-right: 15px;
+    margin-bottom: 15px;
+}
+
+.bd li:nth-child(5n){
+    margin-right: 0;
+}
+
+.bd li .pic{
+    height: 156px;
+}
+
+.bd li .text{
+    padding:20px;
+    height: 115px;
+    background-color: #fff;
+}
+
+.bd li .text h4{
+    margin-bottom: 13px;
+    height: 40px;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+}
+
+.bd li .text p{
+    font-size: 14px;
+    line-height: 20px;
+    color:#999;
+}
+
+.bd li .text p span{
+    color:#fa6400
+}
+
+.bd li .text p i{
+    font-style: normal;
+}
+
+.hd ul{
+    display:flex;
+}
+/* 前端开发工程师 */
+.construct{
+    line-height: 60px;
+    font-size: 21px;
+    line-height: 32px;
+    height:431px;
+}
+.construct .hd ul a{
+    margin-right: 60px;
+    font-size: 16px;
+}
+
+.hd li .active{
+    color: #00a4ff;
+}
+
+.bd{
+    display: flex;
+    justify-content: space-between;
+}
+
+.bd .left{
+    width: 228px;
+}
+.bd .right{
+    width: 957px;
+}
+
+.bd .top{
+    height: 100px;
+    margin-bottom: 15px;
+}
+
+.construct .bd .bottom li:nth-child(4){
+    margin-right: 0;
+}
+
+/* python+区域 */
+.python .bd .bottom li:nth-child(4){
+    margin-right: 0;
+}
+
+.python{
+    line-height: 60px;
+    font-size: 21px;
+    line-height: 32px;
+    height:431px;
+}
+.python .hd ul a{
+    margin-right: 60px;
+    font-size: 16px;
+}
+/* ai区域 */
+.ai .bd .bottom li:nth-child(4){
+    margin-right: 0;
+}
+
+.ai{
+    line-height: 60px;
+    font-size: 21px;
+    line-height: 32px;
+    height:316px;
+}
+.ai .hd ul a{
+    margin-right: 60px;
+    font-size: 16px;
+}
+/* java区域 */
+.java .bd .bottom li:nth-child(4){
+    margin-right: 0;
+}
+
+.java{
+    line-height: 60px;
+    font-size: 21px;
+    line-height: 32px;
+    height:316px;
+}
+.java .hd ul a{
+    margin-right: 60px;
+    font-size: 16px;
+}
+
+/* 版权区域 */
+.patent{
+
+    margin-top: 60px;
+    padding:60px;
+    height: 333px;
+    background-color: #fff;
+}
+
+.patent .wrapper{
+    display: flex;    
+    justify-content: space-between;
+}
+
+.patent .left{
+    width: 440px;
+    height: 148px;
+}
+
+.patent .left p{
+    font-size: 12px;
+    line-height: 17px;
+    color:#666;
+    margin-top:24px;
+    margin-bottom: 14px;
+}
+
+.patent .left .download{
+    width: 120px;
+    height: 36px;
+    text-align: center;
+    line-height: 36px;
+    color:#00a4ff;
+    border: 1px solid #00a4ff;
+    
+}
+
+.patent .right{
+    display:flex;
+}
+.patent .right dl{
+    margin-right: 130px;
+}
+.patent .right dt{
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+.patent .right a{
+    font-size: 14px;
+    color:#666;
+}
